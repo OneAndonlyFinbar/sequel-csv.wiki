@@ -16,3 +16,29 @@ Aggregate Functions
 |--------|-----------------------------|
 | MAX()  | Maximum value for column    |
 | MIN()  | Minimum value for column    |
+
+## Examples
+
+Selecting all rows
+
+```sql
+SELECT * FROM users
+```
+
+Select single column
+
+```sql
+SELECT money FROM users
+```
+
+Selecting maximum value in `money` column
+
+```sql
+SELECT MAX(money) FROM users
+```
+
+Selecting maximum value in `money` column `WHERE` user is above level 10
+
+```sql
+SELECT MAX(money) FROM users WHERE level > 10
+```
