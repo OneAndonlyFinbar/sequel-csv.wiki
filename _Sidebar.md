@@ -1,3 +1,3 @@
 <ul>
-<li href="">SELECT Statement</li>
+<li href="https://github.com/OneAndonlyFinbar/sequel-csv/wiki/SELECT">SELECT Statement</li>
 </ul>
