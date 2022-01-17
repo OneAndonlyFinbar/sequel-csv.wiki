@@ -4,6 +4,7 @@ The `SELECT` command can be used to select certain aspects of a table.
 ```sql
 SELECT
 [ALL | COLUMN | AGGREGATE_FUNCTION]
+[AS alias]
 [FROM table]
 [WHERE condition(s)]
 ```
