@@ -43,3 +43,15 @@ Selecting maximum value in `money` column `WHERE` user is above level 10
 ```sql
 SELECT MAX(money) FROM users WHERE level > 10
 ```
+
+Aliasing column `userId` to `id`
+
+```sql
+SELECT userId AS id FROM users WHERE userId = 5
+```
+
+Aliasing maximum `userId` column to `highestUserId
+
+```sql
+SELECT max(userId) AS highestUserId FROM users
+```
