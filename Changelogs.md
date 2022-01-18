@@ -1,4 +1,4 @@
-v1.2.0 - v1.2.1
+v1.2.0 - v1.2.2
 
 Added availability to select multiple columns based on csv, ex: `SELECT column1, column2 FROM table`
 
