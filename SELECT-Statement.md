@@ -58,5 +58,5 @@ SELECT userId AS id FROM users WHERE userId = 5
 Aliasing maximum `userId` column to `highestUserId
 
 ```sql
-SELECT max(userId) AS highestUserId FROM users
+SELECT MAX(userId) AS highestUserId FROM users
 ```
