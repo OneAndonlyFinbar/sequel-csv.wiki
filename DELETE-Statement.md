@@ -1,4 +1,4 @@
-The `SELECT` command can be used to select certain aspects of a table.
+The `DELETE` command can be used to delete certain rows of a table.
 
 ## Syntax
 ```sql
