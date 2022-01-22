@@ -1,4 +1,4 @@
-The `SELECT` command can be used to select certain aspects of a table.
+The `SELECT` command can be used to select rows aspects of a table.
 
 ## Syntax
 ```sql
