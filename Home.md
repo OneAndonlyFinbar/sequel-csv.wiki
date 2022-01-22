@@ -1,1 +1,7 @@
-This documentation is a wip
+Directory:
+
+- Statements
+  - Delete Statement
+  - Select Statement
+  - Insert Statement
+- Changelogs
