@@ -3,8 +3,8 @@ The `INSERT` command can be used to insert a single row into a table.
 ## Syntax
 ```sql
 INSERT
-[INTO table]
-[(column_list)]
+[INTO] table
+[(column_name), [column_name,]]
 [VALUES (value_list)]
 ```
 
