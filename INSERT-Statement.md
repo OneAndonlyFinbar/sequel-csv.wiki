@@ -1,5 +1,3 @@
-> The `INSERT` command is currently functioning improperly, this issue is #1 in priority to be fixed
-
 The `INSERT` command can be used to insert a single row into a table.
 
 ## Syntax
