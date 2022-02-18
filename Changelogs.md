@@ -1,4 +1,5 @@
 v1.6.0
+
 Fixed major bug with `INSERT` command
 
 v1.5.0
