@@ -9,20 +9,6 @@ SELECT
 [WHERE condition(s)]
 ```
 
-## Compatibility
-
-Aggregate Functions
-
-| Name   | Description                  |
-|--------|------------------------------|
-| MAX()  | Maximum value for column     |
-| MIN()  | Minimum value for column     |
-| SUM()  | Sum value for column         |
-| COUNT()| Row count                    |
-| STDEV()| Column Standard Deviation    |
-| AVG()  | Column Average               |
-
-
 ## Examples
 
 Selecting all rows
