@@ -6,4 +6,5 @@ Statements
 <a href="https://github.com/OneAndonlyFinbar/sequel-csv/wiki/DELETE-Statement"><li>DELETE Statement</li></a>
 </ul>
 <a href="https://github.com/OneAndonlyFinbar/sequel-csv/wiki/changelogs"><li>Changelogs</li></a>
+<a href="https://github.com/OneAndonlyFinbar/sequel-csv/wiki/Aggregate-Functions"><li>Aggregate Functions</li></a>
 </ul>
