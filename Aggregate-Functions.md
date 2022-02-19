@@ -4,11 +4,11 @@ Aggregate functions perform a calculation on a set of values and return a single
 
 The following supported aggregate functions are listed below.
 
-| Function |
-|----------|
-| MAX()    |
-| MIN()    |
-| SUM()    |
-| AVG()    |
-| COUNT()  |
-| STDEV()  |
+| Name   | Description                  |
+|--------|------------------------------|
+| MAX()  | Maximum value for column     |
+| MIN()  | Minimum value for column     |
+| SUM()  | Sum value for column         |
+| COUNT()| Row count                    |
+| STDEV()| Column Standard Deviation    |
+| AVG()  | Column Average               |
